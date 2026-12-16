@@ -1,0 +1,3 @@
+# Single-package project. No dependency needs its install script here, so skipped
+# build scripts are reported as a warning instead of failing the install.
+strictDepBuilds: false

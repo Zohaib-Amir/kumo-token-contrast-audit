@@ -1,0 +1,22 @@
+{
+  "name": "kumo-token-contrast-audit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WCAG 2.x contrast matrix for Kumo's semantic color tokens, read from the published theme CSS.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "audit:contrast": "node --experimental-strip-types --disable-warning=ExperimentalWarning src/cli.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@cloudflare/kumo": "2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "vite": "^8.0.0",
+    "vitest": "^5.1.0"
+  }
+}
